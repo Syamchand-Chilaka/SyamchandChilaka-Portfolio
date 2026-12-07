@@ -677,10 +677,10 @@
     </section>
 
     <!-- Portfolio Artifacts (IWU MS in AI coursework) -->
-    <section id="artifacts" data-reveal>
+    <section id="artifacts">
         <div class="container">
             <h2 class="section-heading">Portfolio Artifacts</h2>
-            <p style="color: var(--text-muted); margin-bottom: 28px; font-size: 15px;">Artifacts created during my M.S. in Artificial Intelligence coursework at Indiana Wesleyan University, presented as evidence of applied skills.</p>
+            <p style="color: var(--text-muted); margin-bottom: 28px; font-size: 15px;">Artifacts created during my M.S. in Artificial Intelligence coursework at Indiana Wesleyan University, presented as evidence of applied skills. Intended audience: hiring managers evaluating end-to-end AI/ML capability, and practitioners interested in the methods behind each build.</p>
             <div class="exp-item">
                 <div class="exp-role">Artifact 1: ML Study Buddy — A RAG-Based AI Study Assistant</div>
                 <div class="exp-meta">AIML-500 Machine Learning Fundamentals · October 2026</div>
@@ -758,6 +758,25 @@
                     <p><strong>References:</strong> Scenario exercise from Indiana Wesleyan University (2026), AIML-500 course content; all reasoning and decisions are my own responses from the exercise.</p>
                 </div>
             </div>
+            <div class="exp-item" style="margin-top: 36px;">
+                <div class="exp-role">Artifact 5: The Practical AI Brief — An Industry Newsletter on Commercial AI</div>
+                <div class="exp-meta">AIML-500 Machine Learning Fundamentals · December 2026</div>
+                <p style="margin: 16px 0 10px;">
+                    <a href="artifact-ai-brief.pdf" download class="btn btn-filled">Download the newsletter (PDF)</a>
+                </p>
+                <img src="artifact-ai-brief.jpg" alt="First page of The Practical AI Brief newsletter on commercial AI applications" style="width: 100%; max-width: 760px; border-radius: 8px; margin: 14px 0 22px; border: 1px solid rgba(100,255,218,0.15);" onerror="this.style.display='none';">
+                <div style="font-size: 15px; line-height: 1.7;">
+                    <p style="margin-bottom: 12px;"><strong>Introduction:</strong> This is a subscriber-style industry newsletter I researched and wrote, analyzing commercial AI products launched in a single month (November-December 2026) across three industries: financial services, healthcare, and robotics. Every fact was verified against primary sources before publication.</p>
+                    <p style="margin-bottom: 12px;"><strong>Description:</strong> The newsletter filters a month of AI hype down to what businesses actually shipped: an AI onboarding agent at Northern Trust claiming an 83 percent cut in data preparation time, Novo's AI-connected small-business banking stack, Harrison.ai's FDA Breakthrough-designated radiology report drafter with a 49 percent reporting-time reduction in pilot data, and the arrival of priced, production-scheduled humanoid robots. Each industry section analyzes a selected use case for business impact and future potential, written for readers without an AI background, with a "Month in Numbers" visual summarizing the headline figures.</p>
+                    <p style="margin-bottom: 12px;"><strong>Objective:</strong> To demonstrate a skill the first four artifacts do not: market analysis and accessible communication of current AI developments, tracking what is commercially real in the industry right now and explaining why it matters to a general business audience.</p>
+                    <p style="margin-bottom: 12px;"><strong>Process:</strong> I researched product launches and announcements from the past month, selected three industries matching my professional background, verified every claim against the original press releases and industry reports, flagged company-stated figures as such, and wrote the analysis in newsletter form, leading each section with the story and closing with my own assessment of impact and future potential. I designed a stat-tile graphic to make the headline numbers scannable.</p>
+                    <p style="margin-bottom: 12px;"><strong>Tools and Technologies Used:</strong> Industry research across verified primary sources (press releases, FDA announcements, industry trade publications); data visualization (Python, matplotlib) for the summary graphic; Claude (Anthropic) for research assistance and formatting, with my own verification, industry selection, and analysis.</p>
+                    <p style="margin-bottom: 6px;"><strong>Value Proposition:</strong></p>
+                    <p style="margin-bottom: 12px;"><em>Unique Value:</em> Technical professionals who can also track the commercial landscape and explain it simply are rare. This artifact shows I read the industry, separate shipped reality from demos, treat vendor-claimed numbers with appropriate skepticism, and communicate for decision-makers, the skill that turns an engineer into an advisor.</p>
+                    <p style="margin-bottom: 12px;"><em>Relevance:</em> Every organization deciding where to invest in AI needs people who know what is actually working commercially, right now, across industries. This newsletter is direct evidence of that market awareness, current to the month of publication.</p>
+                    <p><strong>References:</strong> FinTech Futures (2026), November 2026 top AI stories; PR Newswire (2026), Novo AI launch announcement; Business Wire (2026), Harrison.ai FDA Breakthrough Device Designation; The CODEW (2026), Autonomous and Robotics Watch. Full linked sources are in the newsletter.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -810,7 +829,7 @@
                     revealObserver.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0 });
         revealEls.forEach(el => revealObserver.observe(el));
 
         // Scrollspy active nav link
